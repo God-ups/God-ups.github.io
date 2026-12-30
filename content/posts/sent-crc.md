@@ -3,7 +3,6 @@ title: "SENT (SAE J2716) CRC 校验完整说明"
 date: 2026-11-20T17:37:00+08:00
 draft: false
 tags: ["SENT", "CRC", "SAE J2716"]
-categories: ["协议笔记"]
 ---
 
 # SENT (SAE J2716) CRC 校验完整说明

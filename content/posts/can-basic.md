@@ -3,7 +3,6 @@ title: "CAN 波形介绍与 CAN 协议帧解析"
 date: 2026-11-20T15:27:00+08:00
 draft: false
 tags: ["CAN", "示波器", "协议"]
-categories: ["CAN/LIN"]
 ---
 
 # CAN 波形介绍与 CAN 协议帧解析
