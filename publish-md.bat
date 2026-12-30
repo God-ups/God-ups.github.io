@@ -21,6 +21,11 @@ if /I "%vis%"=="P" (
   exit /b
 )
 set /p slug=Article slug (english lowercase, e.g. can-basic):
+if "%slug%"=="" (
+  echo Slug is required. Nothing copied.
+  pause
+  exit /b 1
+)
 set /p src=Source .md path (quoted if spaces):
 if not exist "%root%\%dest%" mkdir "%root%\%dest%"
 if not exist "%root%\%imgdir%\%slug%" mkdir "%root%\%imgdir%\%slug%"
